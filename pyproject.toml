@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "broc-forge-mcp"
+version = "0.1.0"
+description = "Docker-aware MCP server for ACE-Step 1.5 music generation via remote Gradio UI"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0,<2.0.0",
+    "playwright>=1.61.0",
+    "yt-dlp>=2026.7.4",
+    "soundfile>=0.13.1",
+    "librosa>=0.11.0",
+    "numpy>=1.26.4",
+    "psutil>=7.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+midi = [
+    "basic-pitch>=0.4.0",
+    "pretty_midi>=0.2.10",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[project.scripts]
+broc-forge-mcp = "broc_forge_mcp.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["broc_forge_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
