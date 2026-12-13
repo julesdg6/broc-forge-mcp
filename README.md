@@ -2,6 +2,8 @@
 
 Docker-aware MCP server for ACE-Step 1.5 music generation via remote Gradio UI.
 
+![Broc Logo](assets/broc-logo-256.png)
+
 ## Why This Exists
 
 SongForge-MCP requires a local ACE-Step installation and launches it as a subprocess. This version connects to an already-running ACE-Step instance (e.g., Docker container) without needing local files or GPU setup.
