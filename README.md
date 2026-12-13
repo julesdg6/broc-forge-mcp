@@ -2,7 +2,7 @@
 
 Docker-aware MCP server for ACE-Step 1.5 music generation via remote Gradio UI.
 
-![Broc Logo](assets/broc-logo-256.png)
+![Broc Logo](assets/broc-logo-stylized.png)
 
 ## Why This Exists
 
